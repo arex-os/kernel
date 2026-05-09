@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+
+%:
+    dh $@
+
+override_dh_auto_build:
+    echo "Building Arex OS kernel..."
+    # Kernel build commands will be added later.
+
+override_dh_auto_install:
+    echo "Installing kernel..."
+    # Install steps will be added later.

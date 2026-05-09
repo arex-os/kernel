@@ -1,0 +1,27 @@
+Source: arexos-kernel
+Section: kernel
+Priority: optional
+Maintainer: Arex OS Developers <dev@arexos.org>
+Build-Depends:
+ debhelper-compat (= 13),
+ bc,
+ bison,
+ flex,
+ libssl-dev,
+ libelf-dev,
+ dwarves,
+ kmod,
+ cpio
+Standards-Version: 4.6.2
+
+Package: linux-image-arexos-standard
+Architecture: amd64
+Depends: \${misc:Depends}
+Description: Arex OS Standard Kernel
+ A stable, well-tested kernel based on Debian Testing.
+
+Package: linux-image-arexos-performance
+Architecture: amd64
+Depends: \${misc:Depends}
+Description: Arex OS Performance Kernel
+ A low-latency kernel tuned for gaming, audio, and development workloads.

@@ -1,0 +1,4 @@
+# Common kernel config options for Arex OS
+CONFIG_ZSWAP=y
+CONFIG_Z3FOLD=y
+CONFIG_ZSMALLOC=y
